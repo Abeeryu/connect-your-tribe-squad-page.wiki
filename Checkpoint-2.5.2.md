@@ -16,7 +16,7 @@
 
 8. Ik weet wat routes zijn en kan zelf een nieuwe route aanmaken (2)
 
-9. Ik weet wat request en response argumenten zijn in een functie voor het laden van data (2)
+9. Ik weet wat request en response argumenten zijn in een functie voor het laden van data (1)
 
 10. Ik heb gebruik gemaakt van een request parameter om specifieke data te laden (1)
 
@@ -24,19 +24,19 @@
 
 12. Ik kan uitleggen wat EJS doet en waarom het nodig is om met Express.js een website te maken (3)
 
-13. Ik weet hoe ik data naar EJS verstuur om dit te gebruiken bij het renderen van een pagina (2)
+13. Ik weet hoe ik data naar EJS verstuur om dit te gebruiken bij het renderen van een pagina (1)
 
-14. Ik heb een nieuwe route gemaakt en nieuwe data meegegeven aan een EJS file (2)
+14. Ik heb een nieuwe route gemaakt en nieuwe data meegegeven aan een EJS file (1)
 
 15. Ik weet waar een foreach loop voor gebruikt wordt en pas het toe in een EJS file om HTML te renderen (1)
 
 16. Ik kan in EJS een controle maken waarmee de avatar niet getoond wordt als deze niet in [whois.fdnd.nl](http://whois.fdnd.nl/) is ingevuld (2)
 
-17. Ik heb een strategie voor debuggen in EJS (2)
+17. Ik heb een strategie voor debuggen in EJS (0)
 
 18. Ik kan data fetchen uit een REST API (2)
 
-19. Ik snap het verschil tussen HTTP_REQUESTS van het type GET, POST en PATCH (2)
+19. Ik snap het verschil tussen HTTP_REQUESTS van het type GET, POST en PATCH (1)
 
 20. Ik kan data uit een REST API filteren of sorteren (2)
 
